@@ -1,0 +1,2 @@
+[app]
+server1 ansible_host=web2 ansible_user=root
